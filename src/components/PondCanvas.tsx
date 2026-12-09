@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 import type {
   AccessoryType,
   BobberState,
@@ -59,6 +60,7 @@ export function PondCanvas({
   newLetterRequest,
   onCatch,
 }: PondCanvasProps) {
+
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const rodActiveRef = useRef(rodActive);
   const onCatchRef = useRef(onCatch);
